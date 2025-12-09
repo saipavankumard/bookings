@@ -1,0 +1,31 @@
+# IDE files
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# Build folders
+target/
+build/
+
+# OS files
+.DS_Store
+
+# Maven folder
+.mvn/
+
+# Dependency cache
+dependency-reduced-pom.xml
+
+# Docker
+*.env
+
+# Sensitive configs (optional)
+application.properties
+application.yml

@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    loadbalancer:
+      enabled: true
+    gateway:
+      discovery:
+        locator:
+          enabled: true  # AUTO ROUTING ENABLED
+          lower-case-service-id: true
+jwt:
+  secret: kN0rDY+j2JYdFQboN+ozlxfOHR1DgcvDq/VofhVHhbk=
+  expiration: 3600000  # 1 hour
+
+server:
+  port: 8085
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

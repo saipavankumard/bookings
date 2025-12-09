@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: hotel-service
+  datasource:
+    url: jdbc:h2:mem:hoteldb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+  data:
+    elasticsearch:
+      client:
+        rest:
+          uris: http://localhost:9200
+
+server:
+  port: 8081
+jwt:
+  secret: kN0rDY+j2JYdFQboN+ozlxfOHR1DgcvDq/VofhVHhbk=  # same Base64 key from user-service
+springdoc:
+  swagger-ui:
+    disable-swagger-default-url: true
+    enabled: true
+  api-docs:
+    enabled: true
+eureka:
+  instance:
+    prefer-ip-address: true
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
